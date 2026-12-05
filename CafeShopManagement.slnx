@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CafeShopManagement/CafeShopManagement.csproj" />
+  <Project Path="CafeShopManagement.Tests/CafeShopManagement.Tests.csproj" />
+</Solution>

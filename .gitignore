@@ -1,0 +1,17 @@
+# .NET build output
+bin/
+obj/
+*.user
+*.suo
+.vs/
+.vscode/
+.idea/
+TestResults/
+
+# Local settings you don't want to share (e.g. your real MySQL password)
+appsettings.Local.json
+*.env
+
+# OS
+Thumbs.db
+.DS_Store
